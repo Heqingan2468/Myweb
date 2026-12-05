@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[62319,["/Myweb/_next/static/chunks/017cssjsef41z.js","/Myweb/_next/static/chunks/0x_af4yg2fbe_.js","/Myweb/_next/static/chunks/00-csyj9a6t-x.js","/Myweb/_next/static/chunks/0h..si.4u_g9t.js"],"default"]
+3:I[66357,["/Myweb/_next/static/chunks/017cssjsef41z.js","/Myweb/_next/static/chunks/0x_af4yg2fbe_.js","/Myweb/_next/static/chunks/00-csyj9a6t-x.js","/Myweb/_next/static/chunks/0h..si.4u_g9t.js"],"default"]
+4:I[38366,["/Myweb/_next/static/chunks/017cssjsef41z.js","/Myweb/_next/static/chunks/0x_af4yg2fbe_.js","/Myweb/_next/static/chunks/00-csyj9a6t-x.js","/Myweb/_next/static/chunks/0h..si.4u_g9t.js"],"default"]
+5:I[97367,["/Myweb/_next/static/chunks/017cssjsef41z.js","/Myweb/_next/static/chunks/0x_af4yg2fbe_.js","/Myweb/_next/static/chunks/00-csyj9a6t-x.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen relative pb-32","children":[["$","$L2",null,{}],["$","$L3",null,{"children":["$","$L4",null,{"posts":[{"slug":"hello-world","title":"第一个文章","description":"Hello world！","tags":["闲谈"],"date":"2026-12-05 22:23:57","formattedDate":"2026.12.05 22:23","cover":"/Myweb/theme-images/hello-world.webp"}],"tags":[{"name":"闲谈","count":1}]}]}]]}],[["$","script","script-0",{"src":"/Myweb/_next/static/chunks/0h..si.4u_g9t.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"kX_JYPVlRRwe2pE54lUGB"}
+7:null
